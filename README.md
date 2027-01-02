@@ -39,7 +39,7 @@ gantt
 | Registration | https://compfest.id/competition/aic |
 | Event site | https://compfest.id |
 
-<div align="right"><sub>Last updated 2027-01-01</sub></div>
+<div align="right"><sub>Last updated 2027-01-02</sub></div>
 
 <!-- AUTO:END -->
 
